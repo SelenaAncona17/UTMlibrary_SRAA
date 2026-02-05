@@ -1,0 +1,11 @@
+C:\programadora\examen\Core\bin\Debug\net8.0\Core.deps.json
+C:\programadora\examen\Core\bin\Debug\net8.0\Core.dll
+C:\programadora\examen\Core\bin\Debug\net8.0\Core.pdb
+C:\programadora\examen\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\programadora\examen\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+C:\programadora\examen\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+C:\programadora\examen\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+C:\programadora\examen\Core\obj\Debug\net8.0\Core.dll
+C:\programadora\examen\Core\obj\Debug\net8.0\refint\Core.dll
+C:\programadora\examen\Core\obj\Debug\net8.0\Core.pdb
+C:\programadora\examen\Core\obj\Debug\net8.0\ref\Core.dll
